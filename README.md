@@ -30,4 +30,4 @@ Gestiona la colección de productos y la interacción con el sistema de archivos
 
 1. Clona este repositorio:
    ```bash
-   git clone [https://github.com/TU_USUARIO/TU_REPOSITORIO.git](https://github.com/TU_USUARIO/TU_REPOSITORIO.git)
+   git clone (https://github.com/kevinalex000-art/Sistema-Gestion-Inventario-UEA.git)
